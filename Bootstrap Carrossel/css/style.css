@@ -1,0 +1,135 @@
+*
+{
+	border:0px solid red;
+}
+html,body
+{
+	margin:0;
+	padding:0;
+	min-height:100%;
+
+}
+
+body
+{
+	background-color:#3463ff;
+}
+#logotipo
+{	margin-top:30px;
+	background-image: url(usaforafrica.jpg);
+	background-size: 100%;
+	background-repeat: no-repeat;
+	width: 100%;
+	height: 250px;
+}
+.redeimg
+{
+	margin-top:15px;
+	height: 64px;
+	width: 64px;
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	float:left;
+	margin-left: 25px;
+	transition-duration: 0.3s;
+}
+.redeimg:hover
+{
+	transform: scale(1.2);
+}
+#foot
+{
+	width: 100%;
+	height: 120px;
+	background-color:#ffffff;
+	padding:10px;
+	margin-top:10px;
+	padding-left:50px;
+}
+#footinfo
+{
+	height: 100%;
+	width: 100px;
+	float:left;
+}
+#footcopy
+{
+	font-size: 30px;
+	width: 62%;
+	margin-top: 35px;
+	margin-left:10px;
+	margin-right:10px;
+	text-align: center;
+	float:left;
+}
+#footredes
+{
+	float:right;
+	width:325px;
+	height:100%;
+}
+#corpo
+{
+	background: #ffffff;
+	width: 93%;
+	height: 100%;
+	min-height:100%;
+	margin-left:auto;
+	margin-right:auto;
+	border-left: 2px solid rbga(255,0,0,1);
+	padding-bottom:25px;
+	font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+	color: #3463ff;
+	text-align: center;
+}
+#navbar
+{
+	background-color:#aa0000;
+	width:100%;
+	min-height:45px;
+}
+ul
+{
+	list-style-type: none;
+	padding:0;
+	margin:0;
+}
+#navbar li
+{
+	float:left;
+	font-size:25px;
+	padding:5px;
+}
+#navbar li:hover
+{
+	transition-duration: 0.3s;
+	background-color:#ffffff;
+}
+a
+{
+	font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+	text-decoration: none;
+}
+a:link,a:visited
+{
+	color: #ffffff;
+}
+a:hover
+{
+	text-decoration: none;
+	color: #8a8a8a;
+}
+.container
+{
+	padding-left:0;
+	padding-right:0;
+	margin-left:0;
+	margin-right:0;
+	margin-left:auto;
+	margin-right:auto;
+	margin-bottom:2px;
+}
+.carousel-control.left,.carousel-control.right
+{
+	width:64px;
+}
